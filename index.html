@@ -12,61 +12,87 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
+font-family:Tahoma,sans-serif;
 }
 
 body{
-background:#000;
-font-family:Tahoma,sans-serif;
+background:#0a0a0a;
 color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.card{
+width:100%;
+max-width:700px;
+background:#111;
+border:1px solid #c9a227;
+border-radius:20px;
+padding:50px 35px;
+box-shadow:0 0 40px rgba(201,162,39,.15);
+}
+
+.name{
 text-align:center;
-padding:40px 20px;
+font-size:38px;
+font-weight:bold;
+color:#c9a227;
+margin-bottom:20px;
 }
 
-.logo{
-width:280px;
-max-width:90%;
+.line{
+width:100px;
+height:2px;
+background:#c9a227;
 margin:0 auto 30px;
-display:block;
 }
 
-h1{
-color:#FFD700;
-font-size:34px;
-margin-bottom:10px;
-}
-
-.subtitle{
+.desc{
+text-align:center;
 font-size:20px;
-color:#fff;
+line-height:2.2;
+color:#e5e5e5;
+margin-bottom:40px;
+}
+
+.contact{
+background:#181818;
+border-radius:12px;
+padding:20px;
 margin-bottom:30px;
 }
 
-.info{
-background:#111;
-border:1px solid #FFD700;
-border-radius:15px;
-padding:20px;
-margin-bottom:25px;
-line-height:2;
-font-size:18px;
+.contact p{
+margin:10px 0;
+font-size:17px;
+color:#f2f2f2;
 }
 
 .btn{
 display:block;
-width:100%;
-max-width:500px;
-margin:12px auto;
-padding:16px;
+text-align:center;
 text-decoration:none;
-border-radius:12px;
-font-size:18px;
-font-weight:bold;
-background:#FFD700;
+background:#c9a227;
 color:#000;
+font-weight:bold;
+padding:15px;
+margin-top:12px;
+border-radius:10px;
+transition:.3s;
 }
 
 .btn:hover{
-opacity:.9;
+background:#e2bc44;
+}
+
+.footer{
+text-align:center;
+margin-top:25px;
+color:#888;
+font-size:14px;
 }
 
 </style>
@@ -74,71 +100,57 @@ opacity:.9;
 
 <body>
 
-<!-- لوگو -->
-<img src="logo.png" class="logo">
+<div class="card">
 
-<h1>امیرحسین آقای رشتی</h1>
-
-<div class="subtitle">
-عضو کانون وکلای دادگستری استان اصفهان
-پذیرش و پیگیری دعاوی کیفری و حقوقی
-شماره پروانه:7135
+<div class="name">
+امیرحسین آقای رشتی
 </div>
 
-<div class="info">
+<div class="line"></div>
 
-شماره تماس:
-<br>
-09136596017
-
-<br><br>
-
-اینستاگرام:
-<br>
-@amirhossein.ar4
-
-<br><br>
-
-تلگرام:
-<br>
-@amir_ar04
-
-<br><br>
-
-ایتا:
-<br>
-@Amirhossein_Agharashti
-
+<div class="desc">
+عضو کانون وکلای دادگستری استان اصفهان<br>
+پذیرش و پیگیری دعاوی کیفری و حقوقی<br>
+شماره پروانه: ۷۱۳۵
 </div>
 
-<a class="btn"
-href="https://isfahanbar.org/search_lawyer.html?p=hfdu.tn2tt2"
-target="_blank">
+<div class="contact">
+<p>📞 09136596017</p>
+
+<a href="https://isfahanbar.org/search_lawyer.html?p=hfdu.tn2tt2"
+target="_blank"
+class="btn">
 مشاهده مشخصات وکیل
 </a>
 
-<a class="btn"
-href="tel:+989136596017">
+<a href="tel:+989136596017"
+class="btn">
 تماس تلفنی
 </a>
 
-<a class="btn"
-href="https://instagram.com/amirhossein.ar4"
-target="_blank">
+<a href="https://instagram.com/amirhossein.ar4"
+target="_blank"
+class="btn">
 اینستاگرام
 </a>
 
-<a class="btn"
-href="https://t.me/amir_ar04"
-target="_blank">
+<a href="https://t.me/amir_ar04"
+target="_blank"
+class="btn">
 تلگرام
 </a>
 
-<a class="btn"
-href="https://eitaa.com/Amirhossein_Agharashti"
-target="_blank">
+<a href="https://eitaa.com/Amirhossein_Agharashti"
+target="_blank"
+class="btn">
 ایتا
 </a>
+
+<div class="footer">
+Attorney at Law
+</div>
+
+</div>
 
 </body>
 </html>
